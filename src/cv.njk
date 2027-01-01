@@ -18,9 +18,10 @@ layout: main.njk
 		<h2>About Me</h2>
 
 		<p class="introParagraph">
-			Full-stack engineer with 20 years experience.
-			Agentic AI user and regular open source contributor
-			Comfortable with both new builds and untangling old messes. I make software tidy, fast and accessible.
+			AI augmented, full-stack engineer with a passion for seamless UX and accessibility.
+			I enjoy building tools for expert users.
+			Comfortable with both new builds and untangling old messes.
+			Open source contributor.
 		</p>
 
 	</div>
@@ -33,7 +34,22 @@ layout: main.njk
 
 	<h3>Languages</h3>
 
-	<p>{% tag "PHP" %}, {% tag "JavaScript" %}, {% tag "Python" %}</p>
+	<div class="languageSkill">
+		{% tag "PHP" %}
+		{% experience 4 %}
+	</div>
+	<div class="languageSkill">
+		{% tag "JavaScript" %}
+		{% experience 4 %}
+	</div>
+	<div class="languageSkill">
+		{% tag "Python" %}
+		{% experience 3 %}
+	</div>
+	<div class="languageSkill">
+		{% tag "Ruby" %}
+		{% experience 2 %}
+	</div>
 
 	<h3>Frameworks</h3>
 
@@ -51,6 +67,10 @@ layout: main.njk
 
 	<p>Copilot CLI, Junie</p>
 
+	<h3>Communication</h3>
+
+    <p>Public speaking, mentoring, presenting.</p>
+
 </div>
 <div class="cvPrimaryCol">
 
@@ -61,21 +81,24 @@ layout: main.njk
 			<h3>Nourish – Lead Engineer</h3>
 			<span class="dRange">4 years (Sep 2022 – Aug 2026)</span>
 		</header>
-		<p>Integrations team. Led 5 engineers. Event-driven integrations, public {% tag "API" %}s and documentation.
-			{% tag "PHP" %} {% tag "Symfony" %}, {% tag "Python" %}, {% tag "JavaScript" %}, {% tag "AWS" %}.
+		<p>Led 5 engineers as the Integrations team. Event-driven integrations, public {% tag "API" %}s and documentation.
+			{% tag "PHP" %} {% tag "Symfony" %}, {% tag "Python" %}, {% tag "JavaScript" %}, {% tag "AWS" %}, {% tag "Ruby" %}.
         </p>
 
-        <p>Built the integration of 2 products that represented half of all new business by the time I exited.
-            Supporting 34,662 profiles actively receiving care across 900 care organizations.
-            Bi-directional synchronisation of data between 2 legacy platforms in different tech stacks,
-            processing 114,000 events p/h from one platform and 213,000 notifications p/h from the other,
-            via a retry mechanism to handle any processing failure. Implemented myriad changes to front-end,
-            API, documentation, AWS lambda and db schema to support the integration.
-        </p>
+        <details>
+            <summary>View More</summary>
 
-        <p>Implemented AI workflows to existing repositories including agentic engineering, AI code review and
-            cross-repo drift detection.
-        </p>
+            <p>Integrated 2 legacy projects built in different tech stacks to make 1 product that by the time I exited was representing half of all new business.
+                Supporting bi-directional data sync of 34,662 active profiles across 900 care organizations.
+                Handling 114,000 events per hour from one platform and 213,000 notifications per hour from the other,
+                via a retry mechanism to handle any processing failure. Implemented myriad changes to front-end,
+                API, documentation, AWS lambda and db schema to support the integration.
+            </p>
+
+            <p>Implemented AI workflows to existing repositories including agentic engineering, AI code review and
+                cross-repo drift detection.
+            </p>
+        </details>
 
 	</section>
 
@@ -88,21 +111,35 @@ layout: main.njk
 			on {% tag tech="PHP 8", tag="php" %} with {% tag "WebSocket" %} {% tag "Firebase" %} Cloud Messaging for notifications.
         </p>
 
-        <p>Led the build of a new backend that published live chat.
-            Automated tests including command-line scripts to produce a simulation of live chat for load-testing whole system.
-            Contributed to {% tag "React Native" %} app.
-        </p>
+        <details>
+            <summary>View More</summary>
+            <p>Led the build of a new backend that published live chat.
+                Automated tests including command-line scripts to produce a simulation of live chat for load-testing whole system.
+                Contributed to {% tag "React Native" %} app.
+            </p>
+        </details>
     </section>
 
 
     <section class="project">
 		<header>
-        	<h3>RCoA – Principal Developer</h3>
+        	<h3>RCoA – Principal Developer (Nomensa)</h3>
 			<span class="dRange">3 years (2017 – 2019)</span>
 		</header>
 
-		<p>Led a team of 3 devs (me + 2). Frontend and backend of complex learning platform built in {% tag "Laravel" %} for <a href="https://www.rcoa.ac.uk/" target="_blank">Royal College of Anaesthetists</a>
+		<p>Led a team of 3 devs (me + 2). Frontend and backend of complex learning platform built in {% tag "Laravel" %}
+		for <a href="https://www.rcoa.ac.uk/" target="_blank">Royal College of Anaesthetists</a>
 		</p>
+
+		<details>
+		    <summary>View More</summary>
+		    <p>A bespoke application for Royal College of Anaesthetists to track learners progress toward qualifying.
+            I was recruited to rescue the project, inheriting the {% tag "Laravel" %} codebase in a bad state and
+            applying best practice to leverage the full power of the framework.
+            Massively expanded test-coverage with {% tag tech="Behat" %} and pipeline/deployment managed
+            through {% tag tech="GitLab CI", tag="ci" %}.
+            Notable features included partial functionality offline via Service Worker API.</p>
+		</details>
     </section>
 
 
@@ -112,8 +149,9 @@ layout: main.njk
 			<span class="dRange">16+ years (Jan 2010 – Ongoing)</span>
 		</header>
 
-		<p>I built Open Mic Finder in 2010, 16 years later it gets 100,000 unique users each month.
-			From {% tag "PHP" %} version 5.4 to 8.3
+		<p>I designed and built Open Mic Finder in 2010, 16 years later it gets 100,000 unique users each month.
+			During that time I've upgraded it through {% tag "PHP" %} version 5.4 to 8.3, implemented responsive design
+			and hundreds of other experiments.
 		</p>
 
 		<ul class="outLink">
@@ -194,30 +232,16 @@ layout: main.njk
 		</ul>
 	</section>
 
-    <section class="project">
-        <header>
-            <h3>Self Employed Web Designer</h3>
-            <span class="dRange">3 years (2008 &ndash; 2011)</span>
-        </header>
-
-	    <p>Rolling my own eCommerce framework that underpinned half a dozen client's sites
-	    </p>
-    </section>
-
-    <section class="project">
-        <header>
-            <h3>Highbridge Caravans – Web Designer</h3>
-            <span class="dRange">2 years (2006 &ndash; 2007)</span>
-        </header>
-
-	    <p>Shot and edited online video tours of vehicles. Overhauled the design of the company website.
-	        Adobe Flash animation and <abbr title="Search engine optimisation">SEO</abbr>.
-	        Learned {% tag "PHP" %} for the role.
-	    </p>
-    </section>
-
 </div>
 <div class="historicRoles">
+
+    <h2>Historic roles</h2>
+
+	<p>Self Employed Web Designer <span class="dRange">3 years (2008 &ndash; 2011)</span></p>
+
+	<p>Web designer at Wessex Malthouse Design <span class="dRange">1 year (2008 &ndash; 2009)</span></p>
+
+	<p>Video &amp; Web designer at Highbridge Caravans <span class="dRange">2 years (2006 &ndash; 2007)</span></p>
 
 	<h2>Other interests</h2>
 
@@ -226,7 +250,6 @@ layout: main.njk
 	<h3>Other (non-web) jobs</h3>
 
 	<p>Commissioning artist / Open mic host / Juggling teacher / Nightclub VJ</p>
-
 
 	<h2>Formal Education</h2>
 	<ul class="formaleducation">
