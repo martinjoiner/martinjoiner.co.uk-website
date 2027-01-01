@@ -34,6 +34,21 @@ export default function(eleventyConfig) {
     return '<span class="tag tag-' + tag.tag + '" data-tag="tag-' + tag.tag + '">' + tag.tech + '</span>'
   });
 
+  eleventyConfig.addShortcode("experience", function (level) {
+
+    if (typeof level === 'string') {
+      level = parseInt(level)
+    }
+
+    let html = `<span class="experienceBattery" role="img" aria-label="${level} out of 4 experience">`
+
+    for (let i = 0; i < 4; i++) {
+      html += i < level ? '<span class="batteryBar batteryBar-filled"></span>' : '<span class="batteryBar"></span>'
+    }
+
+    return html + '</span>'
+  });
+
   eleventyConfig.setInputDirectory("src");
   eleventyConfig.setOutputDirectory("public_html");
 

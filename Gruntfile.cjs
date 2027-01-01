@@ -36,7 +36,7 @@ module.exports = (grunt) => {
         varstmt: true,
         esversion: 6
       },
-      all: ['Gruntfile.js', 'src/js/*.js']
+      all: ['Gruntfile.cjs', 'src/js/*.js']
     }, 
     concat: {
       js: {

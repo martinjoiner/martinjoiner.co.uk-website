@@ -10,7 +10,7 @@
 
 Static HTML files compiled from source Nunjucks files using [Eleventy](https://www.11ty.dev/).
 
-CSS and JavaScript assets built-down using Grunt to lint, concat, minify, version and inject.
+CSS and JavaScript assets built-down using Grunt to lint, concat, minify, version and inject. You will need Grunt installed globally (Run `npm install -g grunt-cli`, see https://gruntjs.com/getting-started for more)
 
 To develop locally run these 2 tasks in separate terminals...
 
